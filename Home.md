@@ -20,7 +20,7 @@ As a developer, I am responsible for delivering a web application with the follo
 
 * Gift list editing: The system will allow users to edit gift lists. Each list will have a descriptive name (e.g., "Epiphany 2024"), a group of selected contacts, and one or more gifts assigned to each person. Each gift will include a name, a status (TO_BUY, PENDING_DELIVERY, RECEIVED), and optionally, a price and a URL to an external website.
 
-### ## Tools Used
+### Tools Used
 IDE: IntelliJ IDEA Community Edition
 
 Database: MySQL (via XAMPP)
