@@ -1,5 +1,36 @@
 Welcome to the GiftsList wiki!
 
+
+Introduction
+A responsive web application must be developed using Java 17+, Spring Boot 3+, Vaadin 24+, and MariaDB/MySQL or any other relational database. The web app will allow users to create and manage gift lists to simplify shopping for key events such as Christmas, Epiphany, etc.
+
+As a developer, I am responsible for delivering a web application with the following features:
+
+User registration: Users can sign up by providing their name, email, and password. The registration process includes two steps, requiring email confirmation via a link sent to the user’s inbox.
+
+Secure login and logout: Authentication will be based on the credentials created during user registration.
+
+Management of contacts: Users can add, edit, and view people close to them (family or friends they might give gifts to). These contacts are not users of the application.
+
+My Lists: A summary screen will display the created gift lists, showing the total cost (sum of all gift prices) and a global status:
+
+CLOSED: All gifts for the people on the list have been purchased.
+
+PENDING: At least one person on the list still doesn't have a purchased gift.
+
+Gift list editing: The system will allow users to edit gift lists. Each list will have a descriptive name (e.g., "Epiphany 2024"), a group of selected contacts, and one or more gifts assigned to each person. Each gift will include a name, a status (TO_BUY, PENDING_DELIVERY, RECEIVED), and optionally, a price and a URL to an external website.
+
+Tools Used
+IDE: IntelliJ IDEA Community Edition
+
+Database: MySQL (via XAMPP)
+
+Deployment: AWS
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 ## Introducción
 
 Se deberá construir una aplicación web responsive con Java 17+, Spring Boot 3+, Vaadin24+ y MariaDB/MySQL o cualquier otra base de datos relacional. La aplicación web permitirá elaborar y gestionar listas de regalos para facilitar las compras de cara a citas claves como Navidades, Reyes, etc.
